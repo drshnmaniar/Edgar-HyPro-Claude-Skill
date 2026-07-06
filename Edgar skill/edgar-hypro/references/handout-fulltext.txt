@@ -1,0 +1,1182 @@
+===== PAGE 1 =====
+Optimize naturally.
+Edgar HyPro 2.12
+Handout
+
+===== PAGE 2 =====
+2Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Table of contents
+1. Introduction
+2. System Components
+3. Your first steps in Edgar HyPro
+4. Power generation
+5. Electricity storage
+6. Electrolysis
+7. Low pressure (LP) gas storage
+8. Fuel cell
+9. Compressor 
+10. High-pressure (HP) gas storage
+11. H2 consumer
+12. Trailer filling station
+13. Electricity consumer
+14. Configuration of pipes
+15. Economic data
+16. LCOH Optimization
+17. Analyze simulation results
+18. Comparison of variants
+19. Tips and tricks
+20. Contact our support
+
+===== PAGE 3 =====
+3Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Edgar HyPro
+Your start into the efficient and optimized 
+planning of Hydrogen Process Chains.
+Intro: Edgar HyPro
+Optimize naturally
+
+===== PAGE 4 =====
+4Edgar – a brand of FI Freiberg Institut GmbH www.edgar.energy
+Edgar HyPro
+Simulation & optimization software
++ Planning tool for hydrogen applications 
+with H2 production and usage
++ Technical configuration and optimized 
+dimensioning of individual components
++ Calculation and analysis of necessary 
+power supply
++ Economical analysis and calculation of H2 
+costs (TOTEX & LCOH)
++ Cloud service und comprehensive support 
+(Software as a Service)
+hrs.edgar.energy
+
+
+===== PAGE 5 =====
+5Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Intro: Edgar HyPro
+01
+Within the project management, 
+you can define multiple system 
+configurations with just a few 
+clicks
+02
+Central data manager with technical 
+and economic information of system 
+components, load profiles & 
+electricity prizes
+
+
+===== PAGE 6 =====
+6Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Intro: Edgar HyPro
+03
+Clear variant comparison 
+with all important technical 
+& economical key figures
+04
+Optimization results:       
+Get an optimal plant for 
+your use case and have all 
+important KPIs at a glance.
+
+
+===== PAGE 7 =====
+7Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+System Components
+Intro: Edgar HyPro
+
+
+===== PAGE 8 =====
+8go-edgar.deEdgar – eine Marke des FI Freiberg Instituts
+Showcase: On-site hydrogen production to supply a 
+logistics HRS & a port filling station
+H₂O
+PEM electrolyzer 
+ [1 MW – 10 MW]
+On-site PV plant
+[5-10 MW]
+MP storage
+[1-10 items,
+max. 500 bar]
+supplemental grid power 
+(Day-Ahead price profile –
+15min)
+Compressor
+swap body filling station
+[MEGC with 300 bar & 500 bar]
+LP storage
+[max. 30 items]
+Heat potential
+electricity storage
+[1.200 kWh/Einheit]
+ HRS logistic 
+depot 
+[310 t/a]
+
+
+===== PAGE 9 =====
+9Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+First steps
+Your First Steps in Edgar HyPro
+
+===== PAGE 10 =====
+10Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Your first steps in Edgar HyPro
+General information
+Under “Customers”, 
+you can integrate a 
+customer database 
+into Edgar. Customer 
+records can be linked 
+to projects.
+Under “My Profile”, you 
+can update your personal 
+details and password or 
+change the language to 
+English.
+Under “Team” you can add further users to your company account. When creating a 
+user, please note that you can assign different roles:
+• Account owner is the user who has control over the company account. They are 
+authorized to make full use of Edgar and manage user accounts. 
+• Administrator is a user who, like an employee, works on projects. They can also 
+define general constraints in the Data Manager that apply globally to all projects.
+• Employee is a user who can create, edit and calculate projects in EDGAR. They can 
+only view the projects they have created themselves.
+
+
+===== PAGE 11 =====
+11Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Your first steps in Edgar HyPro
+1. Create a project
+Enter a unique project name and feel 
+free to enter further project-specific 
+information.
+Create a separate project for 
+one of your use cases if you 
+want to display a different 
+supply situation or a different 
+location.
+Here you can select the data you 
+have created under "Customers“ 
+tab.
+You can move completed projects to 
+the archive later.
+
+===== PAGE 12 =====
+12Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Your first steps in Edgar HyPro
+2. Define plant configuration (optional)
+• as a template for further calculations
+• define: "Which components should my H2 system contain?" 
+
+
+===== PAGE 13 =====
+13Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+2. Define plant configuration (optional)
+• enter a name
+• Create a system diagram as a template for multiple calculations. However, it is 
+no longer necessary to create a template. You can also go straight to the 
+calculations
+• select or deselect components
+• predefine components („pencil-symbol“) 
+Your first steps in Edgar HyPro
+‘I can't switch off the fuel cell because there's no on/off button!’
+Note: First switch on another H2 consumer, then the on/off button will also be 
+displayed on the fuel cell.
+
+
+===== PAGE 14 =====
+14Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Your first steps in Edgar HyPro
+3. Importance of the data manager
+data manager as a central library:
+• All data regarding individual components can be saved 
+here and can be later used as templates for all projects.
+
+===== PAGE 15 =====
+15Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Your first steps in Edgar HyPro
+3. Importance of the data manager
+Data manager awareness:
+▪ Make sure that data sets in your data manager are up-to-date and well 
+maintained. The Edgar standard data sets can serve as your first point of 
+reference.
+▪ Edgar default entries are automatically provided to every user and cannot be 
+deleted or edited.
+▪ You can also use role management to ensure that only authorized users can 
+edit and delete entries in the data manager. (administrator vs. employee)
+Usage of the "Duplicate" function:
+▪ This function is useful for retaining the original data record when making 
+changes. Make sure that the name is clear.
+
+
+===== PAGE 16 =====
+16Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Your first steps in Edgar HyPro
+4. Create a calculation
+
+
+===== PAGE 17 =====
+17Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Your first steps in Edgar HyPro
+4. Create a calculation
+Optimization:
+• User only defines a solution space
+• Within the solution space, the 
+optimization algorithm determines the 
+result with the lowest LCOH
+Individual simulation:
+• Creation of a system with precisely 
+defined system components
+
+
+===== PAGE 18 =====
+18Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Power generation
+System Components in Edgar HyPro
+
+===== PAGE 19 =====
+19Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Onsite power generation
+▪ Activate this button, if
+▪ the electricity is generated in the close environment (on site) and
+▪ the power generation system is connected to the system via a direct line.
+▪ Enter your generation profiles in the Data Manager or select one of our 
+provided profiles.
+▪ For each generation profile, you can select a fixed or variable 
+electricity price from the Data Manager.
+▪ If you are the owner or operator of the renewable energy plant:
+▪ Option 1: Create an electricity tariff with 0 €/MWh in the Data Manager and enter 
+the investment and operating costs of the power generation plant under other 
+investment and operating costs.
+▪ Option 2: Set your individual electricity production costs (LCOE) as the electricity 
+supply price in the Data Manager (= electricity sales at cost price). 
+
+
+===== PAGE 20 =====
+20Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Offsite power generation
+▪ Turn this button on if
+▪ a PPA contract* exists with an external electricity producer
+▪ you want to produce & supply the electricity yourself,             
+but the power generation is not connected to the system via a direct line.
+▪ Enter your generation profiles in the Data Manager or select one of 
+our provided profiles.
+▪ Surplus power from off-site generators is not fed into the grid.
+▪ If you are the owner or operator of the renewable energy plant:
+▪ Option 1: Create an electricity tariff with 0 €/MWh in the Data Manager and 
+enter the investment and operating costs of the power generation plant under 
+other investment and operating costs.
+▪ Option 2: Set your individual electricity production costs (LCOE) as the 
+electricity supply price in the Data Manager (= electricity sales at cost price). 
+* PPA – Power Purchase Agreement (electricity supply contract/electricity purchase contract)
+
+
+===== PAGE 21 =====
+21Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Grid connection point
+▪ When you switch on the grid connection point, power can be 
+provided via off-side generators and the power grid.
+▪ Activate the power limitation if you want to limit the active 
+power of the power transformer.
+▪ The power limitation applies both to power drawn from offsite 
+generators & the power grid and to the feed-in of excess 
+power into the power grid.
+▪ Investment costs for the grid connection point can                                
+be specified either specifically in € or                            
+absolutely in €/kW.
+▪ Maintenance costs can also be entered specifically                    
+in €/a or absolutely as a % of CAPEX.
+
+
+===== PAGE 22 =====
+22Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Power grid
+Grid import allowed:
+▪ The “Grid import allowed” function ensures that the 
+energy requirements of the consumers are covered if 
+the electricity supply from the generation profiles (on-
+site and off-site) with higher priority is insufficient.
+▪ This takes into account the respective minimum 
+coverage ratios for H2 consumers and electricity 
+consumers. 
+▪ Additional electricity can therefore be drawn from the 
+public grid to make up for any shortage.
+Grid feed-in allowed:
+▪ Surplus electricity from on-site generation facilities is 
+fed into the public grid. This can generate additional 
+revenue, which is considered in the economic 
+efficiency calculation. 
+
+
+===== PAGE 23 =====
+23Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Automatic linear scaling of the 
+generation profiles to the 
+nominal output that you enter 
+manually or within the 
+optimization limits.
+→ Don't forget to save!
+Defining power supply
+Categorized generation profiles 
+from the Data Manager
+Prioritizing the generation profiles:
+• Prioritize generation profiles using the arrow buttons
+• Battery storage with downstream priority before grid supply
+• Grid power supply with downstream priority (=“backup”)
+Drop-down selection of a static or flexible 
+electricity tariff from the data manager for the 
+respective power generator
+
+
+===== PAGE 24 =====
+24Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Power generation profiles in the data manager
+▪ Select the producer technology
+▪ Define nominal power to be able to use the scaling function in optimization
+▪ Upload power generation profiles as .csv 
+▪ Visualization in HyPro > Subsequent use as a template for your calculation
+▪ Time steps: quarter hourly or hourly
+▪ Time frame: day, week or year
+Example: Wind generation profiles Example: PV generation profiles
+
+
+===== PAGE 25 =====
+25Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Selecting electricity prices
+▪ Electricity tariffs can be flexibly linked in the 
+calculation:  
+▪ grid purchase and grid feed-in under 
+economic data
+▪ Onsite and offside power generation prices 
+under the tab Power supply
+▪ Using the appropriate profiles from Data 
+Manager under Electricity Prices
+▪ Two options: Static price or flexible price 
+curve in the Data Manager
+
+
+===== PAGE 26 =====
+26Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Electricity storage
+System Components in Edgar HyPro
+
+===== PAGE 27 =====
+27Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Use Electricity storage
+▪ Use of templates for electricity storage from data 
+manager
+▪ When optimising, the SoC's starting value should 
+always be set to 0% to ensure that the minimum 
+storage capacity is guaranteed.
+▪ Specify number of storage modules via fixed value 
+or within optimization limits
+▪ C-Rate: Indicates the maximum charging or 
+discharging power in relation to the capacity
+▪ 1 C = The entire storage capacity can be discharged or charged within an hour.
+▪ 0.5 C = The battery can be fully discharged or charged in a minimum of 2 hours.
+▪ For example, with 8% charging and discharging 
+losses,
+▪ 8% more power is required during charging (600 kWh / 0.92 = 652 kWh) and
+▪ 8% less power is delivered during discharging (600 kWh * 0.92 = 552 kWh).
+
+
+===== PAGE 28 =====
+28Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+ Energy storage in H2 demand-  responsive 
+operation
+▪ Decoupling electricity supply from demand (focus: increasing self-
+consumption)
+▪ Only surplus electricity from the generation profiles is stored in battery storage systems in 
+accordance with the maximum charging capacity before being fed into the grid.
+▪ Battery storage has a lower priority than generation profiles: as long as the battery storage 
+system can still supply electricity, the battery is used as the power source first.
+▪ The battery storage system supplies electricity at its maximum discharge rate to cover the 
+power demand before switching to grid power.
+
+
+===== PAGE 29 =====
+29Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+ Energy storage in price-                regulated 
+operation
+▪ In this operating mode, the battery is used to extend the runtime of the 
+electrolysis process.
+▪ The battery is always charged using the cheapest electricity → So, when 
+driving in this way, it can also draw electricity from the grid if that is cheaper.
+▪ The battery is only charged if the price falls below the upper or lower 
+threshold.
+▪ The cost of drawing electricity stored in the battery is calculated and, due to 
+charging and discharging losses, is always higher than the purchase price.
+▪ Battery power is only used when it offers the best value for money → that is, 
+when generation profiles and grid electricity are more expensive.
+▪ If the capacity of grid connection point is limited, the power supply to the 
+electrolysis system is given higher priority, and the battery receives only the 
+residual power.
+
+
+===== PAGE 30 =====
+30Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Electrolyzer
+System Components in Edgar HyPro
+
+===== PAGE 31 =====
+31Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+▪ Standardized Edgar templates for AEL & PEM 
+electrolysers from 1 - 10 MW, available in the Data 
+Manager, can be used directly
+▪ To analyze the heat utilization potential, also activate 
+this button in the plant diagram
+Selection of electrolysis
+Outlet pressure & Nominal 
+mass flow rate of the 
+electrolyser are taken from 
+the data manager & 
+displayed so that you can 
+easily select a suitable LP gas 
+storage.
+
+
+===== PAGE 32 =====
+32Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+H2 demand-driven 
+electrolysis operation
+▪ The electricity supply and the minimum demand from      
+H2 consumers determine how the electrolysis process      
+operates.
+▪ The electricity is sourced according to the displayed priorities, which you can set.
+▪ Recommendation: Sort the power generators by the lowest electricity prices to 
+ensure that the lowest possible LCOH is achieved.
+▪ Electrolysis is switched on or runs continuously if sufficient power can be supplied 
+from the generation profiles and the battery.
+▪ Electrolysis is only switched off when no H₂ consumers are drawing hydrogen and the 
+storage tanks are 100% filled.
+▪ The electrolysis is powered only by electricity from the grid when there is no longer 
+sufficient hydrogen in the H₂ storage tanks but there is demand from H₂ consumers.
+
+===== PAGE 33 =====
+33Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Price controlled operation of electrolysis
+▪ When electricity prices fluctuate, the electrolysis system operates based on the cheapest electricity price offered by the el ectricity sources. If 
+the electricity price exceeds the upper price threshold, hydrogen production ceases.
+▪ If several electricity sources are available, the cheapest electricity is always selected.
+▪ The battery storage system operates in a different mode and only purchases electricity until the battery is fully charged or the set price 
+threshold is exceeded.
+▪ The longer the forecast period selected, the fewer times the system will switch on and off. A few hours therefore allow the electrolysis system 
+to respond more flexibly to the cheapest electricity supply. 
+▪ Electrolysis is switched off completely if, during the forecast period, the electricity price is 70% above the upper price threshold or if there is an 
+insufficient supply of electricity 
+Electrolysis operated at optimum efficiency
+Electrolysis is operated at full capacity
+Electrolysis in hot standby or switched off
+
+===== PAGE 34 =====
+34Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Power cascade consisting of several 
+electrolysis units
+×
+=
+×
+=
+▪ The electrolysis can also consist of 
+several units of the same type. If you 
+want to operate more than just a 
+single electrolysis, you can simulate 
+or optimize up to 25 electrolysis units.
+▪ Nominal power and nominal mass 
+flow rate are multiplied by the 
+number of electrolysis units to get 
+the nominal total power and the total 
+nominal mass flow rate.
+
+
+===== PAGE 35 =====
+35Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+▪ Stationary load behavior:
+The efficiency 𝜂 [%] is constant across all load states [%] and is calculated as 𝜂 =
+𝑢𝑝𝑝𝑒𝑟 𝑐𝑎𝑙𝑜𝑟𝑖𝑓𝑖𝑐 𝑣𝑎𝑙𝑢𝑒 𝑜𝑓 ℎ𝑦𝑑𝑟𝑜𝑔𝑒𝑛[=39,3889𝑘𝑊ℎ
+𝑘𝑔 ]
+𝑠𝑦𝑠𝑡𝑒𝑚 𝑒𝑛𝑒𝑟𝑔𝑦 𝑐𝑜𝑛𝑠𝑢𝑚𝑝𝑡𝑖𝑜𝑛  
+▪ Dynamic load behavior: 
+▪ Represents the system more realistically and is preferable if the data is available.
+▪ In cascade operation, the preferred load point of the electrolysis units is automatically set to the operating point at which the electrolyser has 
+the highest efficiency. However, if the electrolyser has several operating points with the same maximum efficiency, the operating point with the 
+highest load condition is selected. In our illustration, this would be 53.9 %.
+▪ In both cases, the preferred load point can be a maximum of 93 % because the lower load limit is 7 %. In order to switch on the next electrolysis 
+unit, the missing 7 % is therefore used to start another unit. 
+ 
+Load behavior and preferred load point
+38,5 46,2 53,9
+
+===== PAGE 36 =====
+36Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Low-pressure (LP) 
+gas storage
+System Components in Edgar HyPro
+
+===== PAGE 37 =====
+37Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Select Low-Pressure gas storage
+▪ Use of the appropriate templates from data manager
+▪ Serves as buffer storage after electrolysis to separate 
+electrolysis & subsequent compressor
+▪ The storage tank can only be filled up to the outlet pressure 
+level of the electrolysis
+▪ The initial fill level should always be set to 0% during 
+optimization, as hydrogen pre-stored in the tank has an LCOH 
+of €0/kg, and this factor can influence the optimization result.
+▪ The minimum fill level of the buffer storage can be used to 
+set the percentage of the storage’s capacity that is to be 
+reserved exclusively for low-pressure consumers. It can also 
+help to extend the service life of the storage units, as the 
+compressor is subjected to smaller pressure fluctuations (e.g. 
+30%).
+▪ Edgar‘s recommendation: Size the buffer storage so that it 
+can hold the maximum production rate of the electrolysis for 
+approx. 1 hour (see nominal mass flow of the electrolysis)
+
+
+===== PAGE 38 =====
+38Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Gas storages in data manager
+▪ Technical data (pmin, pmax, volume 
+per storage unit, Woehler 
+diagram, ...)
+▪ Economic data (CAPEX, OPEX, ...)
+
+===== PAGE 39 =====
+39Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Gas storages – Woehler diagram
+• The Woehler diagram describes the 
+resistance of the pressure storage to the 
+dynamically changing storage pressure 
+based on the number of cycles.
+• A full cycle consists of a complete pressure 
+increase and a complete pressure decrease.
+• Several cycles with lower pressure amplitude 
+can also take place within a cycle. 
+• The higher the pressure changes, the fewer 
+cycles the pressure storage can be used until 
+it must be replaced.                                        
+(Risk of material exhaustion)
+• The Woehler diagram serves to calculate the 
+reinvestment costs.
+With pressure changes of 500 bar, this 
+gas storage would have to be replaced 
+after 5,000 cycles.
+In comparison: with pressure changes of 
+only 100 bar, this storage would only 
+need to be replaced after 70,000 cycles.
+
+===== PAGE 40 =====
+40Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Fuel cell
+System Components in Edgar HyPro
+
+===== PAGE 41 =====
+41Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Select Fuel cell
+▪ Use of the appropriate templates from data manager
+▪ Fuel cell is used to reconvert H2 into electricity in order to 
+cover the electricity demand of other electricity 
+consumers
+▪ you must therefore activate & select other electricity 
+consumers
+▪ To analyze the heat utilization potential, also activate this 
+button in the plant diagram
+▪ Fuel cell is supplied with H2 exclusively from the low-
+pressure gas storage 
+▪ It is not possible to utilize the fuel cell and the electrolysis 
+at the same time.
+▪ The fuel cell is designed for off-grid applications only. If 
+the fuel cell shows 0 operating hours, ensure that the 
+power grid is switched off.
+Look Configuration 
+of pipes
+
+===== PAGE 42 =====
+42Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Fuel Cell in data manager
+▪ The characteristic curve for the load behavior is valid in an operating 
+range to be defined (upper and lower load limit) 
+▪ The characteristic curve can be found in the fuel cell data sheet and can 
+be uploaded as a .csv-file. 
+
+
+===== PAGE 43 =====
+43Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Compressor 
+System Components in Edgar HyPro
+
+===== PAGE 44 =====
+44Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Select Compressor
+▪ Activate the compressor if the pressure in the 
+H₂ consumer is higher than that in the 
+electrolysis.
+▪ Select product: Using the appropriate 
+templates from Data Manager
+▪ Care must be taken to ensure that the 
+compressor’s flow rate is selected to match 
+the electrolyser’s production capacity.
+▪ The minimum inlet pressure of the 
+compressor must be lower than the pressure 
+at which electrolysis produces hydrogen.
+▪ If an HD storage is used, the maximum inlet 
+pressure must be at the same level as the 
+highest storage pressure.
+
+
+===== PAGE 45 =====
+45Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+▪ Using the appropriate templates from Data Manager
+▪ Technical specifications (rated power, compressor characteristic 
+diagram, etc.)
+▪ Financial characteristics (CAPEX, OPEX, etc.) 
+Compressor in data manager
+
+
+===== PAGE 46 =====
+46Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Compressor characteristic diagram
+▪ Four-dimensional characteristic diagram: both charts are interrelated
+▪ The H₂ mass flow rate and power consumption depend on the ratio of the compressor’s outlet pressure 
+to its inlet pressure
+▪ The compressor’s H₂ mass flow rate and power consumption are read as follows:
+At  Inlet pressure = 255 bar
+& Outlet pressure = 300 bar
+→ Power consumption = 40,6 kW
+At Input pressure = 255 bar
+& Outlet pressure = 300 bar
+→ H2 mass flow = 470,2 kg/h
+Set output pressure
+
+
+===== PAGE 47 =====
+47Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Receive a compressor sizing proposal
+• The maximum permissible pressure ratio for a 
+compressor stage is set to 2.5 by default, but this 
+can be overridden if necessary.                        
+(=outlet pressure/inlet pressure)
+• The minimum and maximum system pressure are 
+determined by the minimum pressure in the LP 
+storage and the maximum pressure of all selected 
+H₂ consumers, HP storage and the trailer filling 
+system, plus the pressure increase caused by the 
+pipework.
+• You can set the investment and operating costs 
+individually.
+Simplified compressor model
+LP storage
+
+===== PAGE 48 =====
+48Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+High-pressure (HP) 
+gas storage
+System Components in Edgar HyPro
+
+===== PAGE 49 =====
+49Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+HP gas storage
+▪ Use of suitable templates from data 
+manager for HP gas storage
+▪ MD & HD storages can be used 
+(consider characteristic pressure range)
+▪ Define the number of storage units or 
+optimization limits
+▪ The reinvestment costs are calculated 
+via the Wohler diagram.
+▪ To assess whether an HP storage 
+would be of significant benefit to your 
+project, run two optimizations: one 
+with the HP storage and one without.
+See Configuration of 
+pipes
+
+
+===== PAGE 50 =====
+50Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+H2 consumer
+System Components in Edgar HyPro
+
+===== PAGE 51 =====
+51Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+H2 consumer profiles from the data 
+manager with categorization by low 
+pressure & high pressure applications as 
+well as keyword search Change consumer 
+prioritization via 
+arrows
+Fixed priority:
+• HD gas storage always with lower 
+priority (second last priority)
+Entering a minimum coverage 
+(Constraint on LCOH optimization): 
+Simulation aims to maintain this 
+level of coverage in every simulation 
+step (=minute).
+See Configuration 
+of pipes
+Prioritization of H2 consumers
+Linear scaling 
+of the H2 
+demand
+→ Don‘t forget to save
+
+===== PAGE 52 =====
+52Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+▪ Upload H2 consumption profiles as .csv (HRS, industry, pipeline, ...)
+▪ Visualization in HyPro > Subsequent use as a template for calculation
+▪ Time steps: quarter hourly or hourly
+▪ Time frame: day, week or year
+▪ Define sales price (for calculation of payments) 
+▪ Define delivery pressure to the consumer 
+H2 consumers in data manager
+Quarter hourly throughout the week Quarter hourly throughout a year
+
+
+===== PAGE 53 =====
+53Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Trailer filling station
+System Components in Edgar HyPro
+
+===== PAGE 54 =====
+54Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Define trailer filling station for trailers & MEGC
+▪ Using the appropriate templates from Data Manager
+▪ You can define up to 12 Ports (= slots):
+▪ Keep an eye on the maximum mass flow rate for all ports to ensure that demand does not 
+consistently exceed the maximum mass flow rate of the electrolysis process.
+▪ If you need to fill different types of multi-element gas containers (MEGCs), create a separate port for 
+each type.
+▪ If you always want to fill the same type of MEGC, you can simply enter the number of identical ports 
+in the edit window.
+▪ Here, you only specify the cost of the port. You define the selling price of the H2 from the filling station 
+under Economic data. If you also wish to purchase trailers or MEGCs, enter the capital costs under 
+Additional capital costs.
+
+===== PAGE 55 =====
+55Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Define trailer filling station for trailers & MEGC
+▪ The time between fillings refers to the period that 
+elapses after a MEGC has left the port and before the 
+next MEGC is moved to the port, connected and filled.
+▪ By specifying the maximum mass flow rate during filling 
+and the minimum filling rate during filling, you determine 
+how quickly H₂ should flow into the MEGC.               
+For example:
+▪ If the maximum mass flow rate is set to 15 g/s 
+and the minimum filling rate to 100%, the system 
+must fill the MEGC at the maximum mass flow 
+rate every minute.
+▪ At a maximum mass flow rate of 15 g/s and a 
+minimum filling rate of 50%, between 7.5 g/s and 
+15 g/s is dispensed, depending on the available 
+supply of hydrogen
+▪ If the minimum filling rate is set to 0%, the MEGC 
+is classified as an optional H₂ consumer and is 
+only filled if more hydrogen is produced than is 
+consumed by other H₂ consumers.
+
+
+===== PAGE 56 =====
+56Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Trailers & swap bodies in the data manager
+▪ Technical data (pressure area, changeover time, …)
+▪ Economic data (CAPEX & OPEX flat rates)
+
+
+===== PAGE 57 =====
+57Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Electricity consumer
+System Components in Edgar HyPro
+
+===== PAGE 58 =====
+58Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Define electricity consumers
+▪ Use templates for additional electricity consumers from data manager
+▪ Prioritization of electricity consumers  
+▪ Entering a minimum coverage rate for electricity consumers:
+▪ Edgar HyPro aims to maintain this coverage ratio at every 
+simulation step (=minute)
+→ Don’t forget to save
+Automatic linear 
+scaling of the power 
+consumption profile
+
+===== PAGE 59 =====
+59Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Electricity consumption profiles in data manager
+Important aspects:
+▪ Upload electricity consumption profiles as .csv (industry, e-mobility, ...)
+▪ Subsequent use as a template in project work
+▪ Define sales price (for calculation of payments) 
+
+
+===== PAGE 60 =====
+60Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Configuration of 
+pipes
+System Components in Edgar HyPro
+
+===== PAGE 61 =====
+61Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Configuration of pipes
+▪ Can be added to supply H₂ consumers, fuel cell, HD gas storage & trailer 
+filling stations
+▪ Pipe inner diameter
+▪ A larger inner pipe diameter enables higher maximum transferable H₂ mass flows in the pipe. 
+▪ BUT: The larger the inner diameter of the pipe, the stronger the wall thickness must be (larger surface area 
+of the inner pipe wall, which increases the tensions in the pipe)
+▪ Please make sure that pipes with the specified internal diameter for the relevant maximum pressure are 
+available on the market or exist in catalogs or norms.
+▪ Estimated pipe length
+▪ The shorter the pipe, the higher the maximum mass flow that can be transferred 
+▪ Basic assumption in Edgar: Straight pipes
+▪ A more conservative estimation is recommended if pipe bends & intermediate fittings are to be taken into 
+account and therefore the transfer resistances increase. 
+▪ C value: 
+▪ The C-value is a constant for taking into account the effects of pipe friction and describes the smoothness 
+of the pipe material
+▪ value is set at 125 for normal steel pipes and at 200 for particularly smooth pipes, e.g. internally coated 
+pipes
+
+===== PAGE 62 =====
+62Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Economic data
+System Components in Edgar HyPro
+
+===== PAGE 63 =====
+63Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Economic boundary conditions
+• Period under consideration 
+corresponds to the project duration 
+& the profitability table is created 
+over the number of years
+• The inflation rate has a linear effect 
+over the entire period under review 
+(OPEX & revenues are affected)
+• The discount rate affects the 
+levelized cost of hydrogen (LCOH) 
+& is used to discount future costs 
+to the current price level
+• Enter investment & repair costs of 
+the pipelines
+See Grid connection
+See trailer filling
+This is offset against the water 
+consumption for electrolysis (entry 
+in the Data Manager).
+
+===== PAGE 64 =====
+64Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Other CAPEX & other OPEX
+▪ Activation of the H2 Flag: The selected cost item is taken into account in the 
+calculation of LCOH.
+▪ CAPEX/OPEX subsidies can be entered by entering negative figures (enable 
+the H₂ flag)
+▪ Price development rate: enter positive & negative percentage rates
+▪ Single & multiple year selection is possible
+▪ Year 0 = year of investment, Year 1 = first year of operation 
+
+
+===== PAGE 65 =====
+65Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Funding
+▪ If funding is available for a project, you can adjust the following settings as 
+needed:
+▪ Is this an investment funding or operating cost funding (if the funding covers both aspects, 
+create two entries)
+▪ Funding rates expressed as an absolute amount or as a percentage,
+• Investment cost subsidies can be limited to maximum subsidy amounts
+▪ Whether the entire system or only individual components are funded,
+▪ In which years the funding is paid out.
+
+===== PAGE 66 =====
+66Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+LCOH optimization
+Result evaluation in Edgar HyPro
+
+===== PAGE 67 =====
+67Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Benefits of LCOH optimization
+• Find the optimal configuration and sizing for the 
+entire system
+• Identify the ideal power supply option
+• Time-saving – get reliable results quickly
+• Streamlining work – avoiding iterative individual 
+simulations
+• High productivity – despite limited staff 
+resources
+
+
+===== PAGE 68 =====
+68Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Functionality of LCOH optimization
+The optimization algorithm can size the following plant components in such a way 
+that the selected consumers’ demand is met and the levelized cost of hydrogen 
+(LCOH) is minimized:
+• Rated capacity of renewable 
+energy generation profiles
+• Number of electrolysis units 
+of the same type and of 
+different types
+• Number of low-pressure 
+storage tanks of the same 
+type
+• Number of high-pressure 
+tanks of the same type
+• Number of battery storage 
+units of the same type
+
+===== PAGE 69 =====
+69Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Functionality of optimization
+• The design parameters define the range of 
+options within which the optimization algorithm 
+is allowed to search for the best solution.
+• The optimization algorithm varies the design 
+parameters to determine the plant 
+configuration with the lowest LCOH.
+• Care is always taken to ensure compliance with 
+the specified minimum electricity coverage 
+ratios and minimum hydrogen coverage ratios.
+
+
+===== PAGE 70 =====
+70Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Optimization overview
+▪ Optimization objective: plant configuration and sizing with the lowest 
+hydrogen production costs 
+▪ Restrictions: Compliance with the specified minimum coverage ratios for H₂ 
+consumers and electricity consumers
+Box plot display of all 
+simulations carried out, 
+organized by LCOH and 
+generations, showing 
+minima, maxima, 
+quantiles and medians. 
+Also available for 
+download as a .csv or 
+.png file
+Simulations Duration
+
+===== PAGE 71 =====
+71Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Validation of the optimization
+• This is what the optimization process for 
+your result should look like
+• LCOH without a warning sign  
+ → Restrictions are being observed
+• The range of LCOH is becoming 
+increasingly narrower over the generations 
+and is approaching a minimum value
+
+===== PAGE 72 =====
+72Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Validation of the optimization
+• If a yellow warning sign appears in the LCOH 
+results, this means that the minimum coverage 
+ratios for consumers could not be met.
+• The optimization process shown here indicates 
+that the range of results does not narrow across 
+generations.
+• As the restrictions cannot be satisfied within the 
+optimization limits, you should check the result 
+for suitability and adjust your inputs if 
+necessary. 
+→ Lower minimum cover requirement
+→ Increase the scope for optimization
+
+
+===== PAGE 73 =====
+73Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Analyze simulation 
+results
+Result evaluation in Edgar HyPro
+
+===== PAGE 74 =====
+74Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+KPI Dashboard
+Representation of H2 
+quantity produced & 
+allocation of H2 among 
+consumers
+Here you can view the details of the 
+proposed compressor sizing.
+
+
+===== PAGE 75 =====
+75Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+KPI Dashboard
+Boxplot Representation of Storage Utilization indicating:
+- Minimum & Maximum Storage Levels
+- Median
+- Quantiles
+𝐻2 𝑐𝑜𝑛𝑠𝑢𝑚𝑒𝑟 𝑐𝑜𝑣𝑒𝑟𝑎𝑔𝑒 𝑟𝑎𝑡𝑒 =
+ 𝐷𝑒𝑙𝑖𝑣𝑒𝑟𝑒𝑑 𝐻2[𝑡
+𝑎]
+𝑅𝑒𝑞𝑢𝑖𝑟𝑒𝑑 𝐻2[𝑡
+𝑎]
+Corresponds to the remaining utilization potential of the 
+electrolysis as a percentage of the total number of hours in 
+a year (8,760 hours)
+𝑃𝑜𝑤𝑒𝑟 𝑐𝑜𝑛𝑠𝑢𝑚𝑒𝑟𝑠 𝑐𝑜𝑣𝑒𝑟𝑎𝑔𝑒 𝑟𝑎𝑡𝑒 = 𝐸𝑙𝑒𝑐𝑡𝑟𝑖𝑐𝑖𝑡𝑦 𝐷𝑒𝑙𝑖𝑣𝑒𝑟𝑒𝑑
+𝐸𝑙𝑒𝑐𝑡𝑟𝑖𝑐𝑖𝑡𝑦 𝑅𝑒𝑞𝑢𝑖𝑟𝑒𝑑
+𝑈𝑡𝑖𝑙𝑖𝑧𝑎𝑡𝑖𝑜𝑛 𝑅𝑎𝑡𝑖𝑜 𝑜𝑓 𝑃𝑜𝑤𝑒𝑟 𝑃𝑟𝑜𝑑𝑢𝑐𝑒𝑟𝑠 = 𝐸𝑙𝑒𝑐𝑡𝑟𝑖𝑐𝑖𝑡𝑦 𝑈𝑠𝑒𝑑
+𝐸𝑙𝑒𝑐𝑡𝑟𝑖𝑐𝑖𝑡𝑦 𝑃𝑟𝑜𝑣𝑖𝑑𝑒𝑑
+
+===== PAGE 76 =====
+76Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+KPI Dashboard
+= Download 
+graphs as         
+.svg or .png  
+The magnifying glass icon takes 
+you to the relevant detailed 
+results.
+
+===== PAGE 77 =====
+77Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Energy balance Detailed analysis of annual energy 
+consumption, also available for 
+download as a CSV file
+
+===== PAGE 78 =====
+78Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Progression charts
+9 graphs of the power 
+components,
+14 graphs of the H2 
+components &
+2 graphs of the waste 
+heat potential selectable
+Zoom or select a specific time range 
+down to 1 minute
+Toggle visibility 
+of individual 
+components 
+on the graph
+= Annual View
+           = Download  
+graphs  as .svg 
+or .png
+Grid Feed-in = 
+Negative values
+Grid Supply = 
+Positive values
+
+===== PAGE 79 =====
+79Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Progression charts
+Display of the zoom function:
+• Both diagrams are shown 
+with the same time selection
+• Time range resolution with 
+an accuracy of 1 minute
+
+
+===== PAGE 80 =====
+80Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Economic results
+OPEX & Revenues displayed by 
+system components
+CAPEX displayed by 
+system components
+LCOH is calculated using the following formula:
+You can view the exact cost components in the CSV table.
+Percentage composition of the LCOH
+
+===== PAGE 81 =====
+81Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Economic results
+Expand & 
+collapse table 
+costs items
+TOTEX & 
+Revenue Table 
+available for 
+download
+
+===== PAGE 82 =====
+82Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Comparison of variants
+Result evaluation in Edgar HyPro
+
+===== PAGE 83 =====
+83Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+• You will find the variant comparison as a separate menu item in the navigation bar 
+on the left.
+• Use the variant comparison tool if you wish to compare the following points:
+• multiple plant designs and configurations for a project site,
+• different power supply options,
+• a plant with the same design but under different economic conditions 
+(stress test, sensitivity analysis), or
+• preferred calculations from different projects.
+Use the variant comparison
+The percentage increase always 
+refers to the reference calculation 
+(1st column)
+
+===== PAGE 84 =====
+84Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Tips & tricks
+Additional information
+
+===== PAGE 85 =====
+85Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Editing CSV files in Excel
+1. Select the “Data” tab
+2. Click “From Text/CSV” and 
+select a file
+3. Under Data Type Detection, 
+select “Do not detect data types”
+4. Confirm by clicking “Load”
+If the decimal separators are 
+displayed as periods, you can use 
+the keyboard shortcut “Ctrl+h” to 
+change them to commas. Click 
+“Replace All” to confirm.
+▪ Profiles and trend charts can be downloaded from 
+Edgar in CSV format
+▪ If the data in Excel is not displayed correctly in the 
+number format, you can import the CSV file as 
+follows:
+1
+2
+3
+4
+(point)
+(comma)
+
+===== PAGE 86 =====
+86Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Contact Support
+Result evaluation in Edgar HyPro
+
+===== PAGE 87 =====
+87Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Further Questions?
+→ Contact our Support!
+▪ Use the support button in Edgar HyPro
+▪ You can place your inquiries via an easily accessible contact form 
+▪ An employee will contact you as soon as possible to answer your request
+
+
+===== PAGE 88 =====
+88Edgar – a brand of FI Freiberg Institut GmbH www.go-edgar.de
+Nancy
+Kolb
+Customer Experience Engineer
+Mobile phone  +49 152 2170 9901
+nancy.kolb@freiberg-institut.de
+Your support contact
+FI Freiberg Institut für Energie- 
+und Klimaökonomie GmbH
+Roter Weg 41/43
+D-09599 Freiberg
+Phone +49 3731 781 170
+mail@freiberg-institut.de 
+www.go-edgar.de
+Optimize naturally.
